@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { Link } from "react-router";
-import { api } from "../api";
+import { api } from "../api"; import ExportButton from "../components/ExportButton";
 import { formatDate, dueStatus, eyeSummary } from "../utils/format";
 
 export default function Patients() {
@@ -30,7 +30,7 @@ export default function Patients() {
             {patients.length} {patients.length === 1 ? "baby" : "babies"}
           </p>
         </div>
-        <Link to="/patients/new" className="btn btn-primary">+ New patient</Link>
+        <div className="flex gap-2"><ExportButton /><Link to="/patients/new" className="btn btn-primary">+ New patient</Link></div>
       </div>
 
       <input className="input mb-4" placeholder="Search by name or hospital..."

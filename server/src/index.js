@@ -4,7 +4,7 @@ import cors from "cors";
 import { connectDB } from "./config/db.js";
 import authRoutes from "./routes/auth.js";
 import patientRoutes from "./routes/patients.js";
-import examRoutes from "./routes/exams.js";
+import examRoutes from "./routes/exams.js"; import exportRoutes from "./routes/export.js";
 
 const app = express();
 
@@ -14,7 +14,7 @@ app.use(express.json());
 app.get("/api/health", (req, res) => res.json({ status: "ok", app: "NeoSight" }));
 app.use("/api/auth", authRoutes);
 app.use("/api/patients", patientRoutes);
-app.use("/api/exams", examRoutes);
+app.use("/api/exams", examRoutes); app.use("/api/export", exportRoutes);
 
 app.use("/api", (req, res) => res.status(404).json({ message: "Route not found" }));
 

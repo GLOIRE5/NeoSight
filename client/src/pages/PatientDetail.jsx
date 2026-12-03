@@ -121,7 +121,7 @@ export default function PatientDetail() {
 
   return (
     <div className="space-y-4">
-      <Link to="/" className="text-sm text-teal-700 hover:underline">&larr; All patients</Link>
+      <Link to="/" className="print-hidden text-sm text-teal-700 hover:underline">&larr; All patients</Link>
 
       <div className="card">
         <div className="flex flex-wrap items-start justify-between gap-3">
@@ -134,7 +134,7 @@ export default function PatientDetail() {
             )}
           </div>
           <div className="flex gap-2">
-            <Link to={`/patients/${id}/edit`} className="btn btn-secondary">Edit</Link>
+            <button onClick={() => window.print()} className="btn btn-secondary">Print</button> <Link to={`/patients/${id}/edit`} className="btn btn-secondary">Edit</Link>
             <button onClick={deletePatient} className="btn btn-secondary text-red-600">Delete</button>
           </div>
         </div>

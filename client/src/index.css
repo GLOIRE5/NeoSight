@@ -32,3 +32,25 @@ body {
     @apply rounded-lg border border-red-200 bg-red-50 px-3 py-2 text-sm text-red-700;
   }
 }
+
+/* Printing: hide menus and buttons, keep colours, avoid splitting cards */
+@media print {
+  header, .btn, .print-hidden {
+    display: none !important;
+  }
+  body {
+    background: white;
+  }
+  * {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  main {
+    max-width: none !important;
+    padding: 0 !important;
+  }
+  .card {
+    box-shadow: none;
+    break-inside: avoid;
+  }
+}
