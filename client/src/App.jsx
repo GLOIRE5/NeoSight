@@ -3,6 +3,8 @@ import { AuthProvider, useAuth } from "./AuthContext";
 import Layout from "./components/Layout";
 import Login from "./pages/Login";
 import Register from "./pages/Register";
+import ForgotPassword from "./pages/ForgotPassword";
+import ResetPassword from "./pages/ResetPassword";
 import Patients from "./pages/Patients";
 import PatientForm from "./pages/PatientForm";
 import PatientDetail from "./pages/PatientDetail";
@@ -33,6 +35,8 @@ export default function App() {
         <Routes>
           <Route path="/login" element={<GuestOnly><Login /></GuestOnly>} />
           <Route path="/register" element={<GuestOnly><Register /></GuestOnly>} />
+          <Route path="/forgot-password" element={<GuestOnly><ForgotPassword /></GuestOnly>} />
+          <Route path="/reset-password" element={<ResetPassword />} />
           <Route element={<RequireAuth><Layout /></RequireAuth>}>
             <Route index element={<Patients />} />
             <Route path="patients/new" element={<PatientForm />} />
