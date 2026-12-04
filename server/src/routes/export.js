@@ -85,7 +85,7 @@ router.get("/excel", async (req, res) => {
     }
 
     const wb = new ExcelJS.Workbook();
-    wb.creator = "NeoSight";
+    wb.creator = "ROP";
     wb.created = new Date();
 
     // ----- Patients sheet -----
@@ -154,7 +154,7 @@ router.get("/excel", async (req, res) => {
 
     const today = new Date().toISOString().slice(0, 10);
     res.setHeader("Content-Type", "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet");
-    res.setHeader("Content-Disposition", `attachment; filename="NeoSight-export-${today}.xlsx"`);
+    res.setHeader("Content-Disposition", `attachment; filename="ROP-export-${today}.xlsx"`);
     await wb.xlsx.write(res);
     res.end();
   } catch (err) {

@@ -16,7 +16,7 @@ export async function sendEmail({ to, subject, html, text }) {
       accept: "application/json",
     },
     body: JSON.stringify({
-      sender: { name: "NeoSight", email: process.env.MAIL_FROM },
+      sender: { name: "ROP", email: process.env.MAIL_FROM },
       to: [{ email: to }],
       subject,
       htmlContent: html,

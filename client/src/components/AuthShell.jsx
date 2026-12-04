@@ -6,8 +6,8 @@ export default function AuthShell({ title, children }) {
       <div className="w-full max-w-sm">
         <div className="mb-6 flex flex-col items-center text-center">
           <Logo className="h-14 w-14" />
-          <h1 className="mt-3 text-2xl font-bold">NeoSight</h1>
-          <p className="text-sm text-slate-500">ROP Screening Records</p>
+          <h1 className="mt-3 text-2xl font-bold">ROP</h1>
+          <p className="text-sm text-slate-500">Screening Records</p>
         </div>
         <div className="card p-6">
           <h2 className="mb-4 text-lg font-semibold">{title}</h2>

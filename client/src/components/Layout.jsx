@@ -12,8 +12,8 @@ export default function Layout() {
           <Link to="/" className="flex items-center gap-2">
             <Logo className="h-9 w-9" />
             <div>
-              <div className="font-bold leading-tight">NeoSight</div>
-              <div className="text-xs leading-tight text-slate-500">ROP Screening Records</div>
+              <div className="font-bold leading-tight">ROP</div>
+              <div className="text-xs leading-tight text-slate-500">Screening Records</div>
             </div>
           </Link>
           <div className="flex items-center gap-3">

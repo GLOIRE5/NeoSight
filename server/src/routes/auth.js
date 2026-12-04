@@ -91,11 +91,11 @@ router.post("/forgot-password", async (req, res) => {
     try {
       await sendEmail({
         to: user.email,
-        subject: "Reset your NeoSight password",
-        text: `Hello ${user.name},\n\nClick this link to choose a new NeoSight password:\n${link}\n\nThe link expires in 1 hour. If you did not ask for this, ignore this email.`,
+        subject: "Reset your ROP password",
+        text: `Hello ${user.name},\n\nClick this link to choose a new ROP password:\n${link}\n\nThe link expires in 1 hour. If you did not ask for this, ignore this email.`,
         html: `
           <div style="font-family:Arial,sans-serif;max-width:480px;margin:auto;color:#0f172a">
-            <h2 style="color:#0f766e">NeoSight</h2>
+            <h2 style="color:#0f766e">ROP</h2>
             <p>Hello ${escapeHtml(user.name)},</p>
             <p>Click the button below to choose a new password:</p>
             <p><a href="${link}" style="display:inline-block;background:#0f766e;color:#fff;padding:12px 20px;border-radius:8px;text-decoration:none;font-weight:bold">Reset password</a></p>

@@ -9,7 +9,7 @@ export default function ExportButton() {
     try {
       const tz = Intl.DateTimeFormat().resolvedOptions().timeZone;
       const today = new Date().toISOString().slice(0, 10);
-      await downloadFile(`/export/excel?tz=${encodeURIComponent(tz)}`, `NeoSight-export-${today}.xlsx`);
+      await downloadFile(`/export/excel?tz=${encodeURIComponent(tz)}`, `ROP-export-${today}.xlsx`);
     } catch (err) {
       window.alert(err.message);
     } finally {
